@@ -14,6 +14,10 @@
 * [Spring Security - OAuth2 Log in](https://docs.spring.io/spring-security/reference/servlet/oauth2/login/index.html)
 * [Sample](https://github.com/spring-projects/spring-security-samples/tree/main/servlet/spring-boot/java/oauth2/login)
 * [분산환경을 위한 HttpSession with Redis](https://docs.spring.io/spring-session/reference/samples.html)
+* Version
+- Jdk : 21
+- SpringBoot : 3.2.4
+- Spring Security : 6.2.3
 
 # Customizing
 * OAuth2UserService 구현체인 DefaultOAuth2UserService 를 참고하여 client 정책에 맞게 구현하여 bean 으로 등록하면 됨.
